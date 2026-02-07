@@ -48,3 +48,4 @@ curl -s -X POST http://localhost:8000/api/chat/policy   -H "Content-Type: applic
    Optional (recommended): `source_file`, `chapter`, `chapter_title`, `page_start`, `page_end`
 3. After upload, select the row(s) and choose admin action:
    **Ingest selected JSONL uploads to Qdrant**
+# buro-onprem-ai-chat
